@@ -7,7 +7,7 @@ const Skill = sequelize.define("Skill", {
   name: { type: DataTypes.STRING, allowNull: false },
   category: { type: DataTypes.STRING, defaultValue: "General" },
   level: {
-    type: DataTypes.ENUM("Beginner", "Intermediate", "Expert"),
+    type: DataTypes.STRING,
     defaultValue: "Intermediate",
   },
   description: { type: DataTypes.TEXT, defaultValue: "" },

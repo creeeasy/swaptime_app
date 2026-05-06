@@ -8,7 +8,7 @@ const Review = sequelize.define("Review", {
   revieweeId: { type: DataTypes.INTEGER, allowNull: false },
   rating: { type: DataTypes.INTEGER, allowNull: false },
   comment: { type: DataTypes.TEXT, defaultValue: "" },
-  role: { type: DataTypes.ENUM("teacher", "learner"), allowNull: false },
+  role: { type: DataTypes.STRING, allowNull: false },
 });
 
 module.exports = Review;

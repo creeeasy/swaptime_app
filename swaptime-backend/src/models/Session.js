@@ -9,7 +9,7 @@ const Session = sequelize.define("Session", {
   durationHours: { type: DataTypes.FLOAT, allowNull: false },
   scheduledAt: { type: DataTypes.DATE, allowNull: false },
   status: {
-    type: DataTypes.ENUM("pending", "confirmed", "completed", "cancelled"),
+    type: DataTypes.STRING,
     defaultValue: "pending",
   },
   notes: { type: DataTypes.TEXT, defaultValue: "" },

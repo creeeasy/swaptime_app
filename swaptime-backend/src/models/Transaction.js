@@ -4,7 +4,7 @@ const sequelize = require("../db");
 const Transaction = sequelize.define("Transaction", {
   id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },
   userId: { type: DataTypes.INTEGER, allowNull: false },
-  type: { type: DataTypes.ENUM("credit", "debit"), allowNull: false },
+  type: { type: DataTypes.STRING, allowNull: false },
   amount: { type: DataTypes.INTEGER, allowNull: false },
   reason: { type: DataTypes.STRING, allowNull: false },
   sessionId: { type: DataTypes.INTEGER, defaultValue: null },
