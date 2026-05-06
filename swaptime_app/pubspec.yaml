@@ -1,0 +1,42 @@
+name: swaptime_app
+description: SwapTime - Skill & Time Exchange Platform
+
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management & navigation
+  get: ^4.6.6
+
+  # HTTP client
+  dio: ^5.3.2
+
+  # Local storage (token)
+  shared_preferences: ^2.2.2
+
+  # UI
+  cached_network_image: ^3.3.0
+  flutter_rating_bar: ^4.0.1
+  intl: ^0.18.1
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
